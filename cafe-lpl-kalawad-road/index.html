@@ -1,88 +1,382 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Cafe LPL | Sizzlers, coffee, pastries and board games, in a colourful café with indoor and outdoor seating. Open till late.</title>
-<meta name="description" content="Cafe LPL, Love Peace Latte, is where Rajkot comes to slow down. Colourful decor, a calm spot on Kalawad Road, friendly staff, and a menu that goes from hot sizzlers to coffee and desserts. Bring friends, pick a board game, stay a while.">
+<meta name="theme-color" content="#0d1424">
+<title>Cafe LPL · Love Peace Latte · Kalawad Road, Rajkot</title>
+<meta name="description" content="Cafe LPL (Love Peace Latte): string lights, steel-blue windows, sizzlers and slow coffee on Kalawad Road, Rajkot. Opens 4 PM.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600&family=Poppins:wght@400;600;700&family=Fraunces:wght@600;700&family=Nunito:wght@400;700&family=Yatra+One&family=Mukta:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat:wght@600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Gujarati:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--p:#2d1b69;--a:#ff5a5f;--bg:#fffdf8;--s:#fff1e6;--tx:#1d1440;--r:18px;--hf:'Poppins', system-ui, sans-serif;--bf:'Poppins', system-ui, sans-serif}
+:root{
+  --night:#0d1424; --night2:#141e33; --steel:#2f5f9e; --steel2:#4a7fc4; --mustard:#f2b705; --coral:#ff5b4a;
+  --cream:#f4ead8; --bulb:#ffd98a; --ink:#e9eef7; --muted:#9fb0cc;
+  --hf:'Bricolage Grotesque',system-ui,sans-serif; --bf:'Inter',system-ui,sans-serif; --hand:'Caveat',cursive;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--bf);color:var(--tx);background:var(--bg);line-height:1.6}
-[data-lang="en"] [lang="gu"],[data-lang="gu"] [lang="en"]{display:none}
-[data-lang="gu"] body,[data-lang="gu"]{font-family:'Noto Sans Gujarati',var(--bf)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.demo{background:#111;color:#fff;font-size:13px;text-align:center;padding:6px 12px}
-.demo a{color:#ffd27a}
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid color-mix(in srgb,var(--tx) 10%,transparent)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font-family:var(--hf);font-size:22px;font-weight:700;color:var(--p);text-decoration:none}
-nav a{margin-left:18px;color:var(--tx);text-decoration:none;font-size:15px}
-.lang{margin-left:18px;border:1px solid var(--p);background:none;color:var(--p);border-radius:var(--r);padding:4px 10px;cursor:pointer;font:inherit;font-size:14px}
-@media(max-width:700px){nav a{display:none}}
-.hero{position:relative;min-height:min(78vh,680px);display:flex;align-items:center;color:#fff;background:#222 center/cover no-repeat;background-image:linear-gradient(135deg,var(--p),var(--a))}
-.hero .wrap{width:100%;text-align:left}
-.hero .kicker{text-transform:uppercase;letter-spacing:.18em;font-size:13px;opacity:.9}
-.hero h1{font-family:var(--hf);font-size:clamp(36px,7vw,72px);line-height:1.1;margin:10px 0 14px}
-.hero p{font-size:clamp(16px,2.4vw,20px);max-width:620px;margin:0 0 26px}
-.btn{display:inline-block;padding:13px 24px;border-radius:var(--r);text-decoration:none;font-weight:600;margin:4px}
-.btn.main{background:var(--a);color:#fff}
-.btn.ghost{border:2px solid #fff;color:#fff}
-section{padding:72px 0}
-section:nth-of-type(even){background:var(--s)}
-h2{font-family:var(--hf);font-size:clamp(28px,4vw,40px);color:var(--p);margin-bottom:24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--bg);border-radius:var(--r);padding:22px;box-shadow:0 2px 14px rgba(0,0,0,.06)}
-.card h3{font-family:var(--hf);color:var(--p);margin-bottom:6px}
-.price{color:var(--a);font-weight:700;margin-top:6px}
-.hl{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:24px}
-.hl li{padding:14px 16px;border-left:4px solid var(--a);background:var(--bg);border-radius:var(--r)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
-.gallery img{width:100%;height:240px;object-fit:cover;border-radius:var(--r);display:block}
-.ph{height:240px;border-radius:var(--r);display:grid;place-items:center;text-align:center;padding:16px;color:#fff;font-family:var(--hf);font-size:22px;background:linear-gradient(135deg,var(--p),var(--a))}
-.ph:nth-child(3n+2){background:linear-gradient(135deg,var(--a),var(--p))}
-.ph:nth-child(3n){background:linear-gradient(160deg,var(--p),#000)}
-.note{font-size:13px;opacity:.7;margin-top:10px}
-.offer{background:var(--a);color:#fff;text-align:center;padding:18px;font-weight:600}
-details{background:var(--bg);border-radius:var(--r);padding:14px 18px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:600}
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-@media(max-width:800px){.visit{grid-template-columns:1fr}}
-iframe{width:100%;height:320px;border:0;border-radius:var(--r)}
-table{width:100%;border-collapse:collapse;margin:12px 0}
-td{padding:6px 0;border-bottom:1px solid color-mix(in srgb,var(--tx) 12%,transparent)}
-form{display:grid;gap:10px;max-width:520px}
-input,textarea,select{font:inherit;padding:12px;border:1px solid #ccc;border-radius:var(--r);width:100%}
-footer{background:var(--p);color:#fff;padding:28px 0;font-size:14px}
-footer a{color:#fff}
-.fab{position:fixed;right:18px;bottom:18px;z-index:9;display:flex;flex-direction:column;gap:10px}
-.fab a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25);text-decoration:none;font-size:24px}
-.fab .w{background:#25d366}.fab .c{background:var(--p)}
+html{scroll-behavior:smooth;background:var(--night)}
+body{font-family:var(--bf);color:var(--ink);background:var(--night);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--mustard);color:var(--night)}
+
+/* demo ribbon */
+.demo{position:relative;z-index:20;background:var(--mustard);color:var(--night);font:600 12.5px/1.4 var(--bf);text-align:center;padding:7px 14px}
+.demo a{font-weight:700}
+
+/* nav */
+nav{position:fixed;inset:auto 0 auto 0;top:38px;z-index:15;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,40px);transition:top .3s,background .3s,backdrop-filter .3s}
+nav.stuck{top:0;background:rgba(13,20,36,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand b{font:800 22px var(--hf);letter-spacing:-.02em}
+.brand span{font:700 22px var(--hand);color:var(--mustard)}
+.navlinks{display:flex;gap:22px;align-items:center}
+.navlinks a{font-size:14px;text-decoration:none;color:var(--muted);transition:color .2s}
+.navlinks a:hover{color:var(--ink)}
+.pill{background:var(--coral);color:#fff!important;padding:10px 18px;border-radius:999px;font-weight:600}
+@media(max-width:760px){.navlinks a:not(.pill){display:none}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:620px;overflow:hidden;display:grid;align-items:end}
+#scene{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 80% at 50% 0%,transparent 40%,var(--night) 100%)}
+.hero-copy{position:relative;z-index:2;padding:0 clamp(18px,5vw,64px) clamp(40px,9vh,90px);max-width:1200px}
+.eyebrow{font:700 26px var(--hand);color:var(--mustard);transform:rotate(-3deg);display:inline-block;margin-bottom:6px}
+.hero h1{font:800 clamp(52px,11vw,150px)/.88 var(--hf);letter-spacing:-.045em}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(60%) rotate(4deg);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.12s;color:var(--steel2)}
+.hero h1 .w:nth-child(3){animation-delay:.24s;color:var(--mustard)}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero p{margin-top:18px;max-width:520px;color:var(--muted);font-size:clamp(15px,1.6vw,18px);line-height:1.6;opacity:0;animation:fade 1s .6s forwards}
+@keyframes fade{to{opacity:1}}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;opacity:0;animation:fade 1s .8s forwards}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.hot{background:var(--coral);color:#fff;box-shadow:0 10px 30px -8px rgba(255,91,74,.7)}
+.btn.line{border:1.5px solid rgba(233,238,247,.35);color:var(--ink)}
+.scrollcue{position:absolute;right:clamp(18px,4vw,48px);bottom:36px;z-index:2;font:600 11px var(--bf);letter-spacing:.3em;writing-mode:vertical-rl;color:var(--muted)}
+.scrollcue::after{content:"";display:block;width:1px;height:60px;margin:12px auto 0;background:linear-gradient(var(--mustard),transparent);animation:drip 1.8s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* string lights divider */
+.bulbs{height:70px;position:relative;overflow:hidden}
+.bulbs svg{width:100%;height:100%}
+.bulb{animation:twinkle 2.6s infinite ease-in-out}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.45}}
+
+/* marquee */
+.marquee{border-block:1px solid rgba(255,255,255,.08);overflow:hidden;white-space:nowrap;padding:20px 0;background:var(--night2)}
+.marquee .track{display:inline-flex;gap:48px;animation:slide 28s linear infinite;font:800 clamp(28px,5vw,56px) var(--hf);letter-spacing:-.02em}
+.marquee .track span:nth-child(3n+1){color:var(--coral)}.marquee .track span:nth-child(3n+2){color:var(--steel2)}.marquee .track span:nth-child(3n){color:var(--mustard)}
+.marquee i{font-style:normal;color:rgba(255,255,255,.25)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section{position:relative;padding:clamp(80px,12vw,150px) clamp(18px,5vw,64px)}
+.kicker{font:700 24px var(--hand);color:var(--mustard)}
+h2{font:800 clamp(38px,6.5vw,84px)/.95 var(--hf);letter-spacing:-.04em;margin:6px 0 22px}
+.lead{color:var(--muted);font-size:clamp(16px,1.7vw,19px);line-height:1.7;max-width:620px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* story / bento */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:130px;gap:14px;margin-top:50px}
+.tile{position:relative;border-radius:22px;overflow:hidden;background:var(--night2)}
+.tile img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.tile:hover img{transform:scale(1.14)}
+.tile figcaption{position:absolute;left:14px;bottom:12px;font:700 22px var(--hand);color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.t1{grid-column:span 7;grid-row:span 3}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 3;grid-row:span 2}
+.tile.stat{display:flex;flex-direction:column;justify-content:center;padding:24px;background:var(--steel)}
+.tile.stat b{font:800 64px/1 var(--hf);letter-spacing:-.04em}
+.tile.stat span{color:#d8e4f6;margin-top:6px}
+@media(max-width:820px){.bento{grid-template-columns:repeat(6,1fr);grid-auto-rows:110px}.t1{grid-column:span 6}.t2,.t3{grid-column:span 6}.t4{grid-column:span 3}.t5{grid-column:span 3}}
+
+/* signpost */
+.signpost{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center;background:linear-gradient(180deg,var(--night),#101a2e)}
+@media(max-width:900px){.signpost{grid-template-columns:1fr}}
+.pole{position:relative;padding-left:24px}
+.pole::before{content:"";position:absolute;left:44px;top:-20px;bottom:-30px;width:10px;border-radius:4px;background:linear-gradient(#e9e2d1,#bfb6a1)}
+.arrow{position:relative;display:flex;align-items:center;gap:14px;width:fit-content;min-width:260px;margin:12px 0;padding:14px 46px 14px 22px;font:700 clamp(26px,3.4vw,38px)/1 var(--hand);color:#fff;text-decoration:none;
+  clip-path:polygon(0 0,calc(100% - 30px) 0,100% 50%,calc(100% - 30px) 100%,0 100%);transform-origin:44px 50%;
+  transform:rotate(var(--r,0deg)) translateX(-30px);opacity:0;transition:transform .9s cubic-bezier(.3,1.6,.4,1),opacity .6s,filter .3s;box-shadow:inset 0 -6px 0 rgba(0,0,0,.18)}
+.arrow.left{clip-path:polygon(30px 0,100% 0,100% 100%,30px 100%,0 50%);padding:14px 22px 14px 46px}
+.arrow small{font:500 13px var(--bf);opacity:.85}
+.pole.in .arrow{opacity:1;transform:rotate(var(--r,0deg))}
+.arrow:hover{filter:brightness(1.12);transform:rotate(0) translateX(8px)!important}
+.a1{background:var(--coral);--r:-3deg}.a2{background:#d6a24a;--r:2deg;transition-delay:.08s}.a3{background:var(--steel);--r:-2deg;transition-delay:.16s}
+.a4{background:#e0453a;--r:3deg;transition-delay:.24s}.a5{background:#e7a93a;--r:-1deg;transition-delay:.32s}.a6{background:#3d6fb6;--r:2deg;transition-delay:.4s}
+
+/* menu */
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:50px;perspective:900px}
+.dish{position:relative;padding:28px;border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);transform-style:preserve-3d;transition:transform .2s ease-out}
+.dish .tag{display:inline-block;font:600 11px var(--bf);letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(242,183,5,.14);color:var(--mustard)}
+.dish h3{font:800 28px/1.05 var(--hf);letter-spacing:-.02em;margin:16px 0 8px;transform:translateZ(30px)}
+.dish p{color:var(--muted);line-height:1.6;transform:translateZ(16px)}
+.dish .emoji{position:absolute;right:20px;top:18px;font-size:34px;transform:translateZ(50px)}
+
+/* shake feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:70px}
+.feature .ph{border-radius:28px;overflow:hidden;aspect-ratio:4/5;transform:rotate(-2deg);box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.feature .ph img{width:100%;height:100%;object-fit:cover}
+@media(max-width:820px){.feature{grid-template-columns:1fr}}
+
+/* numbers */
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.08);border-radius:24px;overflow:hidden;margin-top:40px}
+.numbers div{background:var(--night);padding:30px 22px}
+.numbers b{display:block;font:800 clamp(36px,5vw,58px)/1 var(--hf);letter-spacing:-.04em;color:var(--mustard)}
+.numbers span{color:var(--muted);font-size:14px}
+@media(max-width:760px){.numbers{grid-template-columns:repeat(2,1fr)}}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:stretch}
+@media(max-width:900px){.visit{grid-template-columns:1fr}}
+.card{background:var(--night2);border:1px solid rgba(255,255,255,.08);border-radius:28px;padding:clamp(24px,4vw,40px)}
+.row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.row:last-of-type{border:0}
+.row em{font-style:normal;color:var(--mustard);font-weight:600;min-width:84px}
+form{display:grid;gap:12px;margin-top:20px}
+input,select,textarea{font:inherit;color:var(--ink);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 16px;width:100%}
+input::placeholder,textarea::placeholder{color:#7f8fab}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+iframe{width:100%;height:100%;min-height:360px;border:0;border-radius:28px;filter:invert(.92) hue-rotate(185deg) saturate(.7)}
+
+footer{padding:50px clamp(18px,5vw,64px) 110px;border-top:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+footer b{color:var(--ink)}
+.credit{font-size:12px;opacity:.7}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:10px;background:#25d366;color:#06301a;font-weight:700;padding:14px 18px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px -10px rgba(37,211,102,.8)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.arrow,.hero h1 .w,.hero p,.ctas{opacity:1!important;transform:none!important}}
 </style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head>
 <body>
-<div class="demo"><span lang="en">Free demo website made for Cafe LPL by SocialSphere, Rajkot. Not the official site.</span><span lang="gu">Cafe LPL માટે SocialSphere, રાજકોટ દ્વારા બનાવેલી ફ્રી ડેમો વેબસાઇટ. આ સત્તાવાર સાઇટ નથી.</span> <a href="https://www.instagram.com/socialsphere.it" target="_blank" rel="noopener">@socialsphere.it</a></div>
-<header><div class="wrap"><a class="logo" href="#top">Cafe LPL</a><div>
-<nav><a href="#about"><span lang="en">About</span><span lang="gu">અમારા વિશે</span></a><a href="#services"><span lang="en">Crowd favourites</span><span lang="gu">લોકોના મનપસંદ</span></a><a href="#visit"><span lang="en">Visit</span><span lang="gu">મુલાકાત</span></a><a href="#contact"><span lang="en">Contact</span><span lang="gu">સંપર્ક</span></a></nav>
-<button class="lang" onclick="var h=document.documentElement;h.dataset.lang=h.dataset.lang==='en'?'gu':'en'">EN / ગુજ</button></div></div></header>
-<div class="hero" id="top"><div class="wrap">
-<div class="kicker"><span lang="en">Love · Peace · Latte</span><span lang="gu">લવ · પીસ · લાટે</span></div>
-<h1><span lang="en">Rajkot&#39;s happiest hangout on Kalawad Road</span><span lang="gu">કાલાવડ રોડ પર રાજકોટનું સૌથી ખુશમિજાજ હેંગઆઉટ</span></h1>
-<p><span lang="en">Sizzlers, coffee, pastries and board games, in a colourful café with indoor and outdoor seating. Open till late.</span><span lang="gu">સિઝલર, કોફી, પેસ્ટ્રી અને બોર્ડ ગેમ્સ, ઇન્ડોર અને આઉટડોર બેઠક સાથેના રંગીન કૅફેમાં. મોડી રાત સુધી ખુલ્લું.</span></p>
-<a class="btn main" href="https://wa.me/919978868667?text=Hi%20Cafe%20LPL%2C%20I%20saw%20your%20website."><span lang="en">Book a table on WhatsApp</span><span lang="gu">વોટ્સએપ પર ટેબલ બુક કરો</span></a>
-<a class="btn ghost" href="tel:+919978868667"><span lang="en">Call now</span><span lang="gu">કૉલ કરો</span></a>
+
+<div class="demo">Free demo website made for Cafe LPL by <a href="https://www.instagram.com/socialsphere.it" target="_blank" rel="noopener">SocialSphere, Rajkot</a>. Not the official site.</div>
+
+<nav id="nav">
+  <a class="brand" href="#top"><b>Cafe LPL</b><span>love · peace · latte</span></a>
+  <div class="navlinks">
+    <a href="#place">The place</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
+    <a class="pill" href="#visit">Book a table</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <div class="eyebrow">Kalawad Road, Rajkot · opens 4 PM</div>
+    <h1><span class="w">Love.</span> <span class="w">Peace.</span><br><span class="w">Latte.</span></h1>
+    <p>String lights, steel-blue windows, gravel underfoot and a sizzler on the way. Rajkot's evening hideout for coffee, conversations and one more round of Uno.</p>
+    <div class="ctas">
+      <a class="btn hot" href="#visit">Reserve your table →</a>
+      <a class="btn line" href="#menu">See what's good</a>
+    </div>
+  </div>
+  <div class="scrollcue">SCROLL</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track">
+  <span>Chill</span><i>✦</i><span>Take a break</span><i>✦</i><span>Live</span><i>✦</i><span>Laugh</span><i>✦</i><span>Dream</span><i>✦</i><span>Explore</span><i>✦</i>
 </div></div>
-<div class="offer"><span lang="en">Winter evenings are best outside. Grab the outdoor seats with your gang!</span><span lang="gu">શિયાળાની સાંજ બહાર બેસવા માટે શ્રેષ્ઠ. તમારી ગેંગ સાથે આઉટડોર સીટ લઈ લો!</span></div>
-<section id="about"><div class="wrap"><h2><span lang="en">About us</span><span lang="gu">અમારા વિશે</span></h2><p style="max-width:760px;font-size:18px"><span lang="en">Cafe LPL, Love Peace Latte, is where Rajkot comes to slow down. Colourful decor, a calm spot on Kalawad Road, friendly staff, and a menu that goes from hot sizzlers to coffee and desserts. Bring friends, pick a board game, stay a while.</span><span lang="gu">કૅફે LPL, લવ પીસ લાટે, એ જગ્યા છે જ્યાં રાજકોટ થોડું ધીમું પડે છે. રંગીન સજાવટ, કાલાવડ રોડ પર શાંત જગ્યા, મળતાવડો સ્ટાફ, અને ગરમ સિઝલરથી લઈને કોફી અને ડેઝર્ટ સુધીનું મેનૂ. મિત્રોને લાવો, બોર્ડ ગેમ પસંદ કરો, આરામથી બેસો.</span></p><ul class="hl"><li><span lang="en">4.2★ from 1,100+ Google reviews</span><span lang="gu">1,100+ Google રિવ્યૂમાં 4.2★</span></li><li><span lang="en">Indoor + outdoor seating</span><span lang="gu">ઇન્ડોર + આઉટડોર બેઠક</span></li><li><span lang="en">Board games: chess, Uno &amp; more</span><span lang="gu">બોર્ડ ગેમ્સ: ચેસ, ઉનો અને વધુ</span></li><li><span lang="en">Open till late</span><span lang="gu">મોડી રાત સુધી ખુલ્લું</span></li></ul></div></section>
-<section id="services"><div class="wrap"><h2><span lang="en">Crowd favourites</span><span lang="gu">લોકોના મનપસંદ</span></h2><div class="grid"><div class="card"><h3><span lang="en">Sizzlers</span><span lang="gu">સિઝલર</span></h3><p><span lang="en">Our most-loved dish. Hot, loaded and made to share.</span><span lang="gu">અમારી સૌથી પ્રિય વાનગી. ગરમાગરમ અને શેર કરવા જેવી.</span></p></div><div class="card"><h3><span lang="en">Coffee &amp; Lattes</span><span lang="gu">કોફી અને લાટે</span></h3><p><span lang="en">It&#39;s in our name. Hot or cold, your way.</span><span lang="gu">અમારા નામમાં જ છે. ગરમ કે ઠંડી, તમારી રીતે.</span></p></div><div class="card"><h3><span lang="en">Pastries &amp; Desserts</span><span lang="gu">પેસ્ટ્રી અને ડેઝર્ટ</span></h3><p><span lang="en">The sweet ending every table orders.</span><span lang="gu">દરેક ટેબલ મંગાવે એવો મીઠો અંત.</span></p></div><div class="card"><h3><span lang="en">Shakes, Pizza &amp; Nachos</span><span lang="gu">શેક, પિઝા અને નાચોઝ</span></h3><p><span lang="en">Quick bites for long chats.</span><span lang="gu">લાંબી વાતો માટે ઝડપી નાસ્તો.</span></p></div></div></div></section>
-<section id="gallery"><div class="wrap"><h2><span lang="en">Gallery</span><span lang="gu">ગેલેરી</span></h2><div class="gallery"><figure class="ph"><span><span lang="en">Your sizzler photo</span><span lang="gu">તમારો સિઝલરનો ફોટો</span></span></figure><figure class="ph"><span><span lang="en">Your café interior</span><span lang="gu">તમારું કૅફે ઇન્ટિરિયર</span></span></figure><figure class="ph"><span><span lang="en">Your outdoor seating</span><span lang="gu">તમારી આઉટડોર બેઠક</span></span></figure></div><p class="note"><span lang="en">Sample photos. Your own photos go here.</span><span lang="gu">નમૂનાના ફોટા. અહીં તમારા ફોટા આવશે.</span></p></div></section>
-<section id="faq"><div class="wrap"><h2><span lang="en">Questions</span><span lang="gu">પ્રશ્નો</span></h2><details><summary><span lang="en">Can we book a table for a group?</span><span lang="gu">શું ગ્રુપ માટે ટેબલ બુક થાય?</span></summary><p><span lang="en">Yes. Send us a WhatsApp with the date, time and number of people.</span><span lang="gu">હા. તારીખ, સમય અને લોકોની સંખ્યા સાથે વોટ્સએપ કરો.</span></p></details><details><summary><span lang="en">How do we pay?</span><span lang="gu">પેમેન્ટ કેવી રીતે?</span></summary><p><span lang="en">UPI is the easiest. Ask our staff for other options.</span><span lang="gu">UPI સૌથી સરળ છે. બીજા વિકલ્પો માટે સ્ટાફને પૂછો.</span></p></details><details><summary><span lang="en">Is there parking?</span><span lang="gu">પાર્કિંગ છે?</span></summary><p><span lang="en">Yes, parking is available nearby.</span><span lang="gu">હા, નજીકમાં પાર્કિંગ મળે છે.</span></p></details></div></section>
-<section id="visit"><div class="wrap"><h2><span lang="en">Visit us</span><span lang="gu">અમારી મુલાકાત લો</span></h2><div class="visit"><div><p>Kalavad Rd, near Sanjha Chula restaurant, Rajkot, Gujarat 360005</p><table><tr><td>Every day</td><td>Afternoon till late night</td></tr></table><a class="btn main" href="https://www.google.com/maps/search/?api=1&query=Cafe%20LPL%2C%20Kalavad%20Rd%2C%20near%20Sanjha%20Chula%20restaurant%2C%20Rajkot%2C%20Gujarat%20360005" target="_blank" rel="noopener"><span lang="en">Get directions</span><span lang="gu">રસ્તો જુઓ</span></a></div><iframe loading="lazy" src="https://maps.google.com/maps?q=Cafe%20LPL%2C%20Kalavad%20Rd%2C%20near%20Sanjha%20Chula%20restaurant%2C%20Rajkot%2C%20Gujarat%20360005&output=embed" title="Map"></iframe></div></div></section>
-<section id="contact"><div class="wrap"><h2><span lang="en">Book a table</span><span lang="gu">ટેબલ બુક કરો</span></h2><form onsubmit="event.preventDefault();var f=new FormData(this);location.href='https://wa.me/919978868667?text=Hi%20Cafe%20LPL%2C%20I%20saw%20your%20website.'.split('?')[0]+'?text='+encodeURIComponent('Hi Cafe LPL, I am '+f.get('n')+'. '+f.get('m'))"><input name="n" required placeholder="Your name / તમારું નામ"><textarea name="m" rows="3" required placeholder="Date, time, how many people? / તારીખ, સમય, કેટલા લોકો?"></textarea><button class="btn main" style="border:0;cursor:pointer"><span lang="en">Send on WhatsApp</span><span lang="gu">વોટ્સએપ પર મોકલો</span></button></form></div></section>
-<footer><div class="wrap">© 2026 Cafe LPL, Kalawad Road, Rajkot. <span lang="en">Demo website by</span><span lang="gu">ડેમો વેબસાઇટ:</span> <a href="https://www.instagram.com/socialsphere.it">SocialSphere</a>. <span lang="en">Websites · Social media · Shoots · PR</span><span lang="gu">વેબસાઇટ · સોશિયલ મીડિયા · શૂટ · PR</span></div></footer>
-<div class="fab"><a class="w" href="https://wa.me/919978868667?text=Hi%20Cafe%20LPL%2C%20I%20saw%20your%20website." aria-label="WhatsApp">💬</a><a class="c" href="tel:+919978868667" aria-label="Call">📞</a></div>
-</body></html>
+
+<section id="place">
+  <div class="rv">
+    <div class="kicker">the place</div>
+    <h2>Half shed, half garden,<br>all good vibes.</h2>
+    <p class="lead">Tucked into a quiet lane off Kalawad Road, look for the heart sign. Inside: big blue industrial windows, a mustard-yellow wall of frames and prayer flags overhead. Outside: a picket fence, wooden benches on gravel and a sky full of bulbs. Pick your side.</p>
+  </div>
+  <div class="bento">
+    <figure class="tile t1 rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QX4k7wJA6uGS97ky_oWeQaKDsGoyll2PpC_SsUmz-_C9qgC6C46pfXhP9gPLErrTmKMES6XleKGJocLaq88gtpc5HdSOudQC6VEXq9iV474X8tDSEIpm03B-UKp-7vl_s28efT=w1400-h1050-k-no" alt="Cafe LPL entrance at night with heart sign and string lights"><figcaption>follow the heart sign ♥</figcaption></figure>
+    <figure class="tile t2 rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SeJMMo-OUJRFyFyyjFWsdINEYpFC8bIX6IKpLaIiVS2rjEfi7AmOvRJ5_QIiTjJyaAZyPoQQiDSR9pcuvBkbe5Mv0IQpD2T1s14VzK2xcGQMEYpW4a1fSJRBe1cP5Pj-2nF4yjX5iQML4=w900-h900-k-no" alt="Indoor seating under prayer flags"><figcaption>flags up, phones down</figcaption></figure>
+    <div class="tile t3 stat rv"><b>1,200+</b><span>Google reviews · 4.2★ average. People keep coming back for the ambience.</span></div>
+    <figure class="tile t4 rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RogF9JxhDQPu5yc5b10f_5RW4bwYKhElotPUEfoZT1UZSiIJRLlcl877yBRimHYnp4j78D9RTmf3y2KbtBir82unc82NMrUlcp0uU97cXf67dU8MEREcHYcrSii_14d1YjgLhz=w900-h1100-k-no" alt="Outdoor seating under string lights"><figcaption>under the bulbs</figcaption></figure>
+    <figure class="tile t5 rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Svpru8tlIwF6yIll9UidYLbOaITc1WCCvEJeoz0woPzvodZYXhncL95NGq8riyor5b435jFpcuKGEUZ2VL3iiftGroWivmjQXmInz7Rg1bXm-uVpZyNlJ06LLKfMuzqQlRLTM=w800-h1000-k-no" alt="Yellow wall with framed posters"><figcaption>the yellow wall</figcaption></figure>
+  </div>
+</section>
+
+<div class="bulbs" aria-hidden="true"><svg viewBox="0 0 1200 70" preserveAspectRatio="none" id="bulbs"></svg></div>
+
+<section class="signpost">
+  <div class="rv">
+    <div class="kicker">pick a direction</div>
+    <h2>Which way<br>tonight?</h2>
+    <p class="lead">Our signpost isn't just for photos. Every arrow leads somewhere good.</p>
+  </div>
+  <div class="pole" id="pole">
+    <a class="arrow a1" href="#place">Chill <small>outdoor seats</small></a>
+    <a class="arrow a2 left" href="#menu">Take a break <small>coffee</small></a>
+    <a class="arrow a3" href="#menu">Live <small>sizzlers</small></a>
+    <a class="arrow a4 left" href="#games">Laugh <small>board games</small></a>
+    <a class="arrow a5" href="#menu">Dream <small>desserts</small></a>
+    <a class="arrow a6 left" href="#visit">Explore <small>find us</small></a>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="rv">
+    <div class="kicker">what people order</div>
+    <h2>Hot plates.<br>Cold glasses.</h2>
+    <p class="lead">From sizzling platters to slow coffee, here's what our regulars talk about most.</p>
+  </div>
+  <div class="menu-grid">
+    <article class="dish rv"><span class="emoji">🔥</span><span class="tag">Signature</span><h3>Paneer Shashlik Sizzler</h3><p>Arrives smoking on a hot iron plate. The one everyone says to order.</p></article>
+    <article class="dish rv"><span class="emoji">🌶️</span><span class="tag">Shareable</span><h3>Mexican Hotpot</h3><p>Big, bold and made for the whole table.</p></article>
+    <article class="dish rv"><span class="emoji">☕</span><span class="tag">Coffee bar</span><h3>Einspänner &amp; Dirty Coffee</h3><p>Espresso done properly, with cream on top or cold milk underneath.</p></article>
+    <article class="dish rv"><span class="emoji">🍮</span><span class="tag">New favourite</span><h3>Crème Brûlée Latte</h3><p>Caramelised and dangerously easy to order twice.</p></article>
+    <article class="dish rv"><span class="emoji">🍫</span><span class="tag">Chilled</span><h3>Iced Chocolate</h3><p>Thick, cold and very chocolatey. Pairs well with cheesecake.</p></article>
+    <article class="dish rv"><span class="emoji">🍕</span><span class="tag">Quick bites</span><h3>Pizza &amp; Nachos</h3><p>Exotica pizza and Mexican bean nachos for long conversations.</p></article>
+  </div>
+
+  <div class="feature">
+    <div class="ph rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Swwpjfom693bROxVLihpEEFFRjNyH8g2eiIuetQ4_cKjCwIiLWegyg5Avk8W46M0JKIt9CfQPYxw2GKVqQ8hNLQwSHtiekckO21v5AK_UxAnv17lT7gl_UfSe7bvaBf5WA7XmP3Q=w900-h1125-k-no" alt="Oreo shake in a mason jar"></div>
+    <div class="rv" id="games">
+      <div class="kicker">stay a while</div>
+      <h2>Shakes in jars.<br>Chess on tables.</h2>
+      <p class="lead">Ask for the board games: chess, Uno, building blocks. Order an Oreo shake in a mason jar, grab a corner seat and lose track of time. Nobody's rushing you here.</p>
+    </div>
+  </div>
+
+  <div class="numbers rv">
+    <div><b>4.2★</b><span>on Google</span></div>
+    <div><b>1,200+</b><span>reviews</span></div>
+    <div><b>2</b><span>vibes: indoor + outdoor</span></div>
+    <div><b>4 PM</b><span>doors open, till late</span></div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="rv" style="margin-bottom:40px">
+    <div class="kicker">come say hi</div>
+    <h2>Save a table<br>for tonight.</h2>
+  </div>
+  <div class="visit">
+    <div class="card rv">
+      <div class="row"><em>Where</em><span>Kalavad Rd, near Sanjha Chula restaurant, Rajkot, Gujarat 360005. Look for the heart sign in the lane.</span></div>
+      <div class="row"><em>When</em><span>Every evening from 4 PM till late</span></div>
+      <div class="row"><em>Call</em><a href="tel:+919664679909">096646 79909</a></div>
+      <form id="book">
+        <input name="n" required placeholder="Your name">
+        <div class="two"><input name="d" type="date" required><input name="t" type="time" required value="19:30"></div>
+        <select name="p"><option>2 people</option><option>3-4 people</option><option>5-8 people</option><option>Big group (9+)</option></select>
+        <textarea name="m" rows="2" placeholder="Indoor or outdoor? Birthday? Tell us."></textarea>
+        <button class="btn hot" style="border:0;justify-content:center;cursor:pointer">Send booking on WhatsApp</button>
+      </form>
+    </div>
+    <iframe class="rv" loading="lazy" title="Map to Cafe LPL" src="https://maps.google.com/maps?q=Cafe%20LPL%2C%20Kalavad%20Rd%2C%20Rajkot&z=16&output=embed"></iframe>
+  </div>
+</section>
+
+<footer>
+  <div><b>Cafe LPL</b> · Love Peace Latte · Kalawad Road, Rajkot</div>
+  <div>Demo website by <a href="https://www.instagram.com/socialsphere.it" target="_blank" rel="noopener"><b>SocialSphere</b></a>: websites · social media · shoots · PR</div>
+  <div class="credit">Photos: public Google Maps photos of Cafe LPL, used only for this private preview. Your own shoot replaces them.</div>
+</footer>
+
+<a class="fab" href="https://wa.me/919664679909?text=Hi%20Cafe%20LPL!%20I%27d%20like%20to%20book%20a%20table." aria-label="Chat on WhatsApp">💬 <span>Book on WhatsApp</span></a>
+
+<script>
+// nav stick
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('stuck',scrollY>40),{passive:true});
+// marquee duplicate
+const tr=document.getElementById('track');tr.innerHTML+=tr.innerHTML;
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,#pole').forEach(el=>io.observe(el));
+// stagger bento/dishes
+document.querySelectorAll('.bento .rv,.menu-grid .rv').forEach((el,i)=>el.style.transitionDelay=(i%6)*70+'ms');
+// string lights svg
+(function(){const s=document.getElementById('bulbs');let p='M0 10';const pts=[];for(let i=0;i<=24;i++){const x=i*50,y=10+Math.sin(i/24*Math.PI*4)*0+((i%4===2)?28:(i%2?18:8));pts.push([x,y])}
+let d='M0 8 ';for(let i=0;i<24;i+=2){const a=pts[i],b=pts[i+2]||pts[i];d+=`Q ${(a[0]+b[0])/2} ${a[1]+40} ${b[0]} ${b[1]} `}
+s.innerHTML=`<path d="${d}" stroke="#55607a" stroke-width="2" fill="none"/>`+Array.from({length:24},(_,i)=>{const x=25+i*50,y=24+Math.abs(Math.sin(i/2*Math.PI/2))*14;return `<circle class="bulb" style="animation-delay:${(i*0.37)%2.6}s" cx="${x}" cy="${y}" r="5" fill="#ffd98a"/><circle cx="${x}" cy="${y}" r="14" fill="#ffd98a" opacity=".18"/>`}).join('')})();
+// tilt cards
+if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.dish').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*12}deg) rotateX(${-y*12}deg)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
+// booking -> WhatsApp
+document.getElementById('book').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const msg=`Hi Cafe LPL! Table booking:\nName: ${f.get('n')}\nDate: ${f.get('d')} at ${f.get('t')}\nGuests: ${f.get('p')}\n${f.get('m')||''}`;location.href='https://wa.me/919664679909?text='+encodeURIComponent(msg)});
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const canvas=document.getElementById('scene');
+const small=innerWidth<760;
+const renderer=new THREE.WebGLRenderer({canvas,antialias:!small,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,small?1.5:2));
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+const scene=new THREE.Scene();
+scene.fog=new THREE.FogExp2(0x0d1424,.055);
+const pmrem=new THREE.PMREMGenerator(renderer);
+scene.environment=pmrem.fromScene(new RoomEnvironment(),.04).texture;
+const cam=new THREE.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.2,7.5);
+
+// lights: warm key like bulbs, cool rim like the blue windows
+scene.add(new THREE.AmbientLight(0x334466,.6));
+const key=new THREE.PointLight(0xffc870,40,20);key.position.set(2.5,3,3);scene.add(key);
+const rim=new THREE.PointLight(0x4a7fc4,30,20);rim.position.set(-3,1,-2);scene.add(rim);
+
+// --- cup (Blender GLB if present, else procedural) ---
+const cup=new THREE.Group();scene.add(cup);
+function proceduralCup(){
+  const prof=[[0,0],[.62,0],[.7,.06],[.78,.9],[.82,1.02],[.76,1.02],[.69,.12],[0,.12]].map(p=>new THREE.Vector2(p[0],p[1]));
+  const body=new THREE.Mesh(new THREE.LatheGeometry(prof,64),new THREE.MeshStandardMaterial({color:0x2f5f9e,roughness:.35,metalness:.1}));
+  const handle=new THREE.Mesh(new THREE.TorusGeometry(.26,.065,16,40,Math.PI*1.3),new THREE.MeshStandardMaterial({color:0xf4ead8,roughness:.4}));
+  handle.position.set(.86,.52,0);handle.rotation.z=-Math.PI*.65;
+  const coffee=new THREE.Mesh(new THREE.CircleGeometry(.75,64),new THREE.MeshStandardMaterial({color:0x4a2c1d,roughness:.25}));
+  coffee.rotation.x=-Math.PI/2;coffee.position.y=.9;
+  // latte-art heart
+  const h=new THREE.Shape();h.moveTo(0,-.32);h.bezierCurveTo(-.5,0,-.32,.38,0,.16);h.bezierCurveTo(.32,.38,.5,0,0,-.32);
+  const heart=new THREE.Mesh(new THREE.ShapeGeometry(h,24),new THREE.MeshStandardMaterial({color:0xf4ead8,roughness:.5}));
+  heart.rotation.x=-Math.PI/2;heart.position.y=.905;
+  const saucer=new THREE.Mesh(new THREE.CylinderGeometry(1.25,1.05,.08,64),new THREE.MeshStandardMaterial({color:0xf4ead8,roughness:.45}));
+  saucer.position.y=-.04;
+  const g=new THREE.Group();g.add(body,handle,coffee,heart,saucer);g.position.y=-.5;return g;
+}
+new GLTFLoader().load('../assets/lpl-cup.glb?v=1',gl=>{const m=gl.scene;const b=new THREE.Box3().setFromObject(m),s=b.getSize(new THREE.Vector3());m.scale.setScalar(1.6/Math.max(s.x,s.y,s.z));const b2=new THREE.Box3().setFromObject(m),c=b2.getCenter(new THREE.Vector3());m.position.sub(c);cup.add(m)},undefined,()=>cup.add(proceduralCup()));
+cup.scale.setScalar(small?1.05:1.35);
+
+// steam
+const steamGeo=new THREE.BufferGeometry();const N=small?40:70;const sp=new Float32Array(N*3),sd=new Float32Array(N);
+for(let i=0;i<N;i++){sp[i*3]=(Math.random()-.5)*.6;sp[i*3+1]=Math.random()*2;sp[i*3+2]=(Math.random()-.5)*.6;sd[i]=Math.random()*10}
+steamGeo.setAttribute('position',new THREE.BufferAttribute(sp,3));
+const steam=new THREE.Points(steamGeo,new THREE.PointsMaterial({color:0xffffff,size:.16,transparent:true,opacity:.18,depthWrite:false}));
+steam.position.y=.45;cup.add(steam);
+
+// string lights: catenary of glowing bulbs across the top
+const bulbs=new THREE.Group();scene.add(bulbs);
+const glowTex=(()=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,230,170,1)');g.addColorStop(.25,'rgba(255,200,110,.6)');g.addColorStop(1,'rgba(255,200,110,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c)})();
+for(let row=0;row<3;row++){
+  const z=-2-row*3, y0=3.2+row*.4, span=10+row*4, n=small?10:16;
+  const pts=[];
+  for(let i=0;i<=n;i++){const t=i/n,x=-span/2+t*span,y=y0-Math.sin(t*Math.PI)*.9;pts.push(new THREE.Vector3(x,y,z))}
+  const wire=new THREE.Line(new THREE.BufferGeometry().setFromPoints(new THREE.CatmullRomCurve3(pts).getPoints(80)),new THREE.LineBasicMaterial({color:0x3a4560}));bulbs.add(wire);
+  pts.forEach((p,i)=>{const s=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));s.position.copy(p).add(new THREE.Vector3(0,-.12,0));s.scale.setScalar(.9-row*.15);s.userData.ph=Math.random()*6;bulbs.add(s)});
+}
+// floating bokeh dust
+const bk=new THREE.Group();scene.add(bk);
+for(let i=0;i<(small?14:28);i++){const s=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex,transparent:true,opacity:.35,depthWrite:false,blending:THREE.AdditiveBlending,color:i%3?0xffd98a:0x6f9be0}));s.position.set((Math.random()-.5)*14,(Math.random()-.5)*6,-3-Math.random()*8);s.scale.setScalar(.3+Math.random()*.8);s.userData.v=.1+Math.random()*.3;bk.add(s)}
+
+function size(){const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();cup.position.x=w>900?2.2:0;cup.position.y=w>900?.3:1.1}
+size();addEventListener('resize',size);
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+let visible=true;new IntersectionObserver(([e])=>visible=e.isIntersecting).observe(canvas);
+const clock=new THREE.Clock();
+renderer.setAnimationLoop(()=>{
+  if(!visible)return;
+  const t=clock.getElapsedTime(),sy=Math.min(scrollY/innerHeight,1);
+  cup.rotation.y=t*.35+sy*2.5;cup.rotation.x=.25+my*.2+sy*.4;cup.position.z=sy*1.5;
+  const a=steamGeo.attributes.position.array;
+  for(let i=0;i<N;i++){a[i*3+1]+=.006;a[i*3]+=Math.sin(t*1.5+sd[i])*.0015;if(a[i*3+1]>2.2){a[i*3+1]=0;a[i*3]=(Math.random()-.5)*.5}}
+  steamGeo.attributes.position.needsUpdate=true;
+  bulbs.children.forEach(s=>{if(s.isSprite)s.material.opacity=.75+Math.sin(t*2+s.userData.ph)*.25});
+  bk.children.forEach(s=>{s.position.y+=s.userData.v*.004;if(s.position.y>4)s.position.y=-4});
+  cam.position.x+=(mx*1.2-cam.position.x)*.04;cam.position.y+=(1.2-my*.6-cam.position.y)*.04;cam.lookAt(0,.6,0);
+  renderer.render(scene,cam);
+});
+</script>
+</body>
+</html>
