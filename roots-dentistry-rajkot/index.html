@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4efe7">
+<title>Roots Dentistry · Nanavati Circle, Rajkot</title>
+<meta name="description" content="Roots Dentistry on 150 Feet Ring Road, Rajkot: calm, award-winning clinic interiors, 4.9 stars from 1,680 Google reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://lh3.googleusercontent.com">
+<style>
+:root{--bg:#f4efe7;--ink:#14262c;--muted:#5d6b6e;--acc:#14303a;--accink:#f4efe7;--acc2:#a07a45;--line:rgba(20,38,44,.14);--card:#fbf8f3;--navbg:rgba(244,239,231,.8);--rib:#14303a;--ribink:#efe6d6;--bf:'Inter',system-ui,sans-serif;--brandfont:500 26px 'Fraunces',serif;--h2font:400 clamp(34px,5vw,60px) 'Fraunces',serif}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--bf);color:var(--ink);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+.demo{position:relative;z-index:30;background:var(--rib);color:var(--ribink);font:600 12.5px/1.4 var(--bf);text-align:center;padding:7px 14px}
+.demo a{font-weight:700}
+nav{position:fixed;left:0;right:0;top:34px;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(16px,4vw,44px);transition:top .3s,background .3s,box-shadow .3s}
+nav.stuck{top:0;background:var(--navbg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.05}
+.brand b{font:var(--brandfont)}
+.brand small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.nr{display:flex;gap:10px;align-items:center}
+.nr a.l{font-size:14px;text-decoration:none;color:var(--muted)}
+.nr a.l:hover{color:var(--ink)}
+#lang{font:600 13px var(--bf);border:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 12px;border-radius:999px;cursor:pointer}
+.call{background:var(--acc);color:var(--accink)!important;padding:9px 16px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none}
+@media(max-width:820px){.nr a.l{display:none}}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4.5vw,48px)}
+section{padding:clamp(64px,10vw,120px) 0}
+.kick{font:600 12px var(--bf);letter-spacing:.22em;text-transform:uppercase;color:var(--acc2)}
+h2{font:var(--h2font);letter-spacing:-.02em;margin:10px 0 18px;line-height:1.08}
+.lead{color:var(--muted);font-size:clamp(15px,1.5vw,18px);max-width:620px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px;transition:transform .25s,box-shadow .25s;border:0;cursor:pointer;font-family:var(--bf)}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--acc);color:var(--accink);box-shadow:0 12px 30px -12px var(--acc)}
+.btn.o{border:1.5px solid var(--line);color:var(--ink);background:transparent}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+#stage{position:relative}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:14px;background:var(--card)}
+.chip b{color:var(--acc2);margin-left:6px}
+.src{font-size:12px;color:var(--muted);margin-top:14px}
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(20px,4vw,48px);align-items:stretch}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3.5vw,38px)}
+.vcard dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:18px 0 6px;font-size:15px}
+.vcard dt{color:var(--muted)}
+.vcard iframe{width:100%;border:0;border-radius:22px;min-height:340px;height:100%}
+.mapbox{border-radius:22px;overflow:hidden;min-height:340px;border:1px solid var(--line)}
+.mapbox iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:var(--mapf,none)}
+form.ask{display:grid;gap:10px;margin-top:22px}
+form.ask .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form.ask input,form.ask select,form.ask textarea{width:100%;font:15px var(--bf);padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+form.ask textarea{min-height:76px;resize:vertical}
+footer{padding:44px 0 110px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{display:grid;gap:8px}
+footer b{color:var(--ink)}
+.credit{font-size:12px;opacity:.8}
+.fab{position:fixed;right:16px;bottom:16px;z-index:25;display:flex;align-items:center;gap:8px;background:#25d366;color:#06301a;font-weight:700;text-decoration:none;padding:13px 18px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.45);font-size:15px}
+.fab svg{width:20px;height:20px}
+@media(max-width:520px){.fab span{display:none}.fab{padding:14px}}
+.ghero{opacity:0;transform:translateY(24px);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
+@keyframes up{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.rv,.ghero{opacity:1;transform:none;animation:none;transition:none}}
+
+body.gu{--bf:'Noto Sans Gujarati',system-ui,sans-serif}
+body.gu h1,body.gu h2,body.gu h3{font-family:'Noto Sans Gujarati',system-ui,sans-serif!important;letter-spacing:0!important}
+
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:20px;padding:120px clamp(18px,4.5vw,48px) 60px;max-width:1280px;margin:0 auto}
+.hero h1{font:300 clamp(46px,7.4vw,104px)/.95 'Fraunces',serif;letter-spacing:-.03em}
+.hero h1 em{font-style:italic;color:var(--acc2);font-weight:300}
+.hero p{margin-top:22px;color:var(--muted);font-size:clamp(16px,1.6vw,19px);max-width:500px}
+.stars{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:14px;color:var(--muted)}
+.stars b{font:500 30px 'Fraunces',serif;color:var(--ink)}
+#stage{height:min(78vh,640px)}
+#stage::after{content:"";position:absolute;left:22%;right:22%;bottom:8%;height:28px;border-radius:50%;background:radial-gradient(closest-side,rgba(20,38,44,.25),transparent);filter:blur(6px)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:96px;gap:0}#stage{height:46vh;max-height:380px;order:-1}}
+.marble{position:relative;height:min(82vh,760px);overflow:hidden;border-radius:28px;margin:0 clamp(10px,2vw,24px)}
+.marble img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;will-change:transform}
+.marble .cap{position:absolute;left:clamp(18px,4vw,48px);bottom:clamp(18px,4vw,48px);right:18px;max-width:520px;background:rgba(244,239,231,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:24px 26px;border-radius:20px}
+.marble .cap h3{font:400 clamp(24px,3vw,34px)/1.1 'Fraunces',serif;margin:6px 0 8px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(140px,18vw,230px);gap:14px;margin-top:34px}
+.bento figure{border-radius:20px;overflow:hidden;position:relative}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.bento figure:hover img{transform:scale(1.05)}
+.bento figcaption{position:absolute;left:12px;bottom:12px;background:rgba(20,48,58,.78);color:#f4efe7;font-size:12.5px;padding:6px 11px;border-radius:999px}
+.b1{grid-column:span 4;grid-row:span 2}.b2{grid-column:span 2;grid-row:span 1}.b3{grid-column:span 2;grid-row:span 1}.b4{grid-column:span 3}.b5{grid-column:span 3}
+@media(max-width:700px){.bento{grid-template-columns:1fr 1fr}.b1{grid-column:span 2}.b2,.b3{grid-column:span 1}.b4,.b5{grid-column:span 2}}
+.care{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.care div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;transition:transform .4s,box-shadow .4s}
+.care div:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(20,38,44,.45)}
+.care h3{font:500 22px 'Fraunces',serif;margin:14px 0 6px}
+.care p{color:var(--muted);font-size:15px}
+.care i{font-style:normal;font:300 34px 'Fraunces',serif;color:var(--acc2)}
+@media(max-width:820px){.care{grid-template-columns:1fr}}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.docs div{border-top:1px solid var(--ink);padding-top:16px}
+.docs b{font:400 clamp(24px,3vw,32px) 'Fraunces',serif;display:block}
+.docs span{color:var(--muted);font-size:14px}
+@media(max-width:600px){.docs{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<div class="demo"><span class="t" data-gu="SocialSphere દ્વારા બનાવેલી">Free demo website made by</span> <a href="https://www.instagram.com/socialsphere.it" target="_blank" rel="noopener">SocialSphere</a> <span class="t" data-gu="Roots Dentistry માટેની ફ્રી ડેમો વેબસાઇટ. આ સત્તાવાર સાઇટ નથી.">for Roots Dentistry. Not the official site.</span></div>
+<nav id="nav">
+  <a class="brand" href="#top"><b>Roots</b><small>Dentistry · Rajkot</small></a>
+  <div class="nr"><a class="l" href="#space">Clinic</a><a class="l" href="#care">Care</a><a class="l" href="#visit">Visit</a><button id="lang" type="button" aria-label="Switch language">ગુજરાતી</button><a class="call" href="tel:+918347760330"><span class="t" data-gu="કૉલ">Call</span></a></div>
+</nav>
+
+<header class="hero" id="top">
+  <div>
+    <div class="kick ghero"><span class="t" data-gu="નાણાવટી ચોક · 150 ફૂટ રિંગ રોડ">Nanavati Circle · 150 Feet Ring Road</span></div>
+    <h1 class="ghero d1"><span class="t" data-gu="રાજકોટમાં શાંત, કાળજીભરી &lt;em&gt;દાંતની સારવાર&lt;/em&gt;.">Calm, careful <em>dentistry</em> in Rajkot.</span></h1>
+    <p class="ghero d2"><span class="t" data-gu="Roots Dentistry એ ક્લિનિક છે જેને દર્દીઓ પીડારહિત, ચોખ્ખું અને આરામદાયક કહે છે, અને જેના ઇન્ટિરિયરને રાષ્ટ્રીય ડિઝાઇન એવોર્ડ મળ્યો છે.">Roots Dentistry is the clinic patients describe as painless, spotless and comfortable, with an interior that won a national design award.</span></p>
+    <div class="ctas ghero d3"><a class="btn p" href="#visit"><span class="t" data-gu="એપોઇન્ટમેન્ટ બુક કરો">Book a visit</span></a><a class="btn o" href="tel:+918347760330">083477 60330</a></div>
+    <div class="stars ghero d4"><b>4.9★</b><span><span class="t" data-gu="1,680 Google રિવ્યૂમાંથી">from 1,680 Google reviews</span></span></div>
+  </div>
+  <div id="stage" aria-hidden="true"><canvas id="gl"></canvas></div>
+</header>
+
+<div class="marble" id="space"><img id="plx" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SQUCNK041UaWuEAKWu4WE7jse4nGTqGgL758YjPuqg3rLsCCMNqvGo9kL16ugp1okGhmP8E7xr7_oz6KJ63D00_QIenLqtBgt1DLZVDyQOsVSNfnROzB9too_GgGfVbO7yPnjedg=w1400-h1050-k-no" alt="Roots Dentistry clinic with marble feature wall" loading="lazy">
+  <div class="cap rv"><div class="kick"><span class="t" data-gu="Famdent એવોર્ડ · શ્રેષ્ઠ ક્લિનિક ઇન્ટિરિયર, 2017">Famdent award · best clinic interior (non-metro), 2017</span></div>
+  <h3><span class="t" data-gu="એવું ક્લિનિક જ્યાં મન શાંત થઈ જાય.">A clinic designed to slow your pulse down.</span></h3>
+  <p style="color:var(--muted);font-size:15px"><span class="t" data-gu="માર્બલ, હૂંફાળી લાઇટ અને સફેદ ઓપરેટરી: દર્દીઓ વારંવાર આરામદાયક વાતાવરણની વાત કરે છે.">Marble, warm light and white operatories: patients mention the comfortable environment again and again.</span></p></div>
+</div>
+
+<section><div class="wrap">
+  <div class="kick"><span class="t" data-gu="Roots ની અંદર">Inside Roots</span></div>
+  <h2 class="rv"><span class="t" data-gu="સાચા રૂમ, સ્ટોક ફોટા નહીં.">Real rooms, not stock photos.</span></h2>
+  <div class="bento" data-stagger>
+    <figure class="b1 rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RTRUY3SMgZpNjJAzsMAl289SIEfMREaTmvh_3qOJtyEv7gFwqL1n3SmoBwul4rCA88DG2aD3l21B7-1DfQrOeF6v0lhcV_Qh52rlimqEYr6Iim_09o3pv6RXOrsKqq--Asapaq=w1400-h1050-k-no" alt="White dental operatory" loading="lazy"><figcaption><span class="t" data-gu="ઓપરેટરી">Operatory</span></figcaption></figure>
+    <figure class="b2 rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rs3TlDqOMNUDu0ZZRsOodDNjK3eQ_0ETVFQEvom9yk17-xtbdZiaN7W7VE2bXgEgchDFuvSzQcwdNFOk200yoPsb4_VMFPX5LQm7i-fflJTOuiLbZ1KCtHqDjTgiHwrkZO-P0M=w1400-h1050-k-no" alt="Back-lit glass wall with tooth logo" loading="lazy"><figcaption><span class="t" data-gu="રિસેપ્શન">Reception</span></figcaption></figure>
+    <figure class="b3 rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3BJn60zO8lzX6fJ-_c-wGp7OC86rdCE3lMggjdNeyg5DIXHl0Y09cfNV8Ku38TfUDclu8Z5Kxz5_dmHJFdl257YOxBa8ehnm9jHZzE7ucGG2JllWkZk1l88R2angCArBipjRujg=w1400-h1050-k-no" alt="Roots entrance sign" loading="lazy"><figcaption><span class="t" data-gu="પ્રવેશ">Entrance</span></figcaption></figure>
+    <figure class="b4 rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RTucVnP8snJTjWe5tWbdwuGCxZ6KWwk7eUOOBrB8RtrRVr5969-Rwa-nSIR66uooZU-l66rTWneyTkTzW5eAPPjNUkd5LDT1oLcUHIqZ71iasGSNLQbT1wvONOBTElInEnUQFZ=w1400-h1050-k-no" alt="Operatory with marble counter" loading="lazy"><figcaption><span class="t" data-gu="સારવાર રૂમ">Treatment room</span></figcaption></figure>
+    <figure class="b5 rv"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SQUCNK041UaWuEAKWu4WE7jse4nGTqGgL758YjPuqg3rLsCCMNqvGo9kL16ugp1okGhmP8E7xr7_oz6KJ63D00_QIenLqtBgt1DLZVDyQOsVSNfnROzB9too_GgGfVbO7yPnjedg=w1400-h1050-k-no" alt="Clinic overview" loading="lazy" style="object-position:30% 50%"><figcaption><span class="t" data-gu="માર્બલ દીવાલ">The marble wall</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="care" style="padding-top:0"><div class="wrap">
+  <div class="kick"><span class="t" data-gu="દર્દીઓ શું લખે છે">What patients write about</span></div>
+  <h2 class="rv"><span class="t" data-gu="હળવા હાથ. સ્પષ્ટ જવાબ.">Gentle hands. Clear answers.</span></h2>
+  <p class="lead rv"><span class="t" data-gu="Roots Dentistry ના Google રિવ્યૂમાં સૌથી વધુ આવતા વિષયો, અને કેટલા રિવ્યૂમાં.">The topics that come up most in Roots Dentistry's Google reviews, with how many reviews mention each.</span></p>
+  <div class="chips" data-stagger><span class="chip rv"><span class="t" data-gu="પીડારહિત સારવાર">Painless treatment</span><b>52</b></span><span class="chip rv"><span class="t" data-gu="નમ્ર સ્ટાફ">Polite staff</span><b>47</b></span><span class="chip rv"><span class="t" data-gu="સ્વચ્છતા">Cleanliness</span><b>45</b></span><span class="chip rv"><span class="t" data-gu="આરામદાયક વાતાવરણ">Comfortable environment</span><b>41</b></span><span class="chip rv"><span class="t" data-gu="અક્કલ દાઢ કાઢવી">Wisdom tooth removal</span><b>21</b></span><span class="chip rv"><span class="t" data-gu="બાળકોના દાંત">Kids' dentistry</span><b>13</b></span></div>
+  <p class="src"><span class="t" data-gu="સ્ત્રોત: Google Maps રિવ્યૂ વિષયો, ડિસે. 2026.">Source: Google Maps review topics, Dec 2026.</span></p>
+  <div class="care" data-stagger>
+    <div class="rv"><i>01</i><h3><span class="t" data-gu="રૂટ કેનાલ અને અક્કલ દાઢ">Root canal &amp; wisdom teeth</span></h3><p><span class="t" data-gu="રિવ્યૂમાં સૌથી વધુ ઉલ્લેખ થતી સારવાર, પહેલાં સમજાવીને.">The treatments reviewers mention most, done slowly and explained first.</span></p></div>
+    <div class="rv"><i>02</i><h3><span class="t" data-gu="એલાઇનર અને વ્હાઇટનિંગ">Aligners &amp; whitening</span></h3><p><span class="t" data-gu="ક્લિનિકમાં દર્શાવ્યા મુજબ Invisalign અને દાંત સફેદ કરવા.">Invisalign and teeth whitening, as shown at the clinic.</span></p></div>
+    <div class="rv"><i>03</i><h3><span class="t" data-gu="બાળકો">Children</span></h3><p><span class="t" data-gu="પરિવારો બાળકોને અહીં લાવે છે; શાંત રૂમથી પહેલી મુલાકાત સરળ બને છે.">Families bring kids here; a calm room helps a first visit go well.</span></p></div>
+  </div>
+  <div class="docs" data-stagger>
+    <div class="rv"><b><span class="t" data-gu="ડૉ. અંકિત સિરોદરિયા">Dr. Ankit Sirodariya</span></b><span>Roots Dentistry</span></div>
+    <div class="rv"><b><span class="t" data-gu="ડૉ. પૂજા સિરોદરિયા">Dr. Pooja Sirodariya</span></b><span>Roots Dentistry</span></div>
+  </div>
+</div></section>
+<section id="visit"><div class="wrap">
+  <div class="kick"><span class="t" data-gu="મુલાકાત / એપોઇન્ટમેન્ટ">Visit / Book</span></div>
+  <h2 class="rv"><span class="t" data-gu="સોમ–શનિ, સવારે 10:30 થી સાંજે 7.">Mon–Sat, 10:30 AM to 7 PM.</span></h2>
+  <div class="visit">
+    <div class="vcard rv">
+      <dl><dt><span class="t" data-gu="ફોન">Phone</span></dt><dd><a href="tel:+918347760330">083477 60330</a></dd><dt><span class="t" data-gu="સરનામું">Address</span></dt><dd>208 Jasal Complex, Nanavati Circle, 150 Feet Ring Rd, Rajkot 360007</dd><dt><span class="t" data-gu="સમય">Hours</span></dt><dd><span class="t" data-gu="સોમ–શનિ 10:30 – 7 · રવિ બંધ">Mon–Sat 10:30 AM – 7 PM · Sun closed</span></dd></dl>
+      <div class="ctas"><a class="btn p" href="https://wa.me/918347760330?text=Hello%20Roots%20Dentistry%2C%20I%27d%20like%20to%20book%20an%20appointment."><svg width=18 height=18 viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg> WhatsApp</a><a class="btn o" href="tel:+918347760330">📞 <span class="t" data-gu="કૉલ">Call</span></a><a class="btn o" href="https://www.google.com/maps/dir/?api=1&destination=Roots%20Dentistry%2C%20Jasal%20Complex%2C%20Nanavati%20Circle%2C%20150%20Feet%20Ring%20Road%2C%20Rajkot" target="_blank" rel="noopener">📍 <span class="t" data-gu="રસ્તો">Directions</span></a></div>
+      <form class="ask" id="ask" data-num="918347760330" data-hi="Hello Roots Dentistry! Appointment request:">
+        <div class="row"><input name="Name" required placeholder="Your name" data-ph-gu="તમારું નામ"><input name="Date" type="date" aria-label="Date"></div>
+        <select name="Time" aria-label="Time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+        <textarea name="Note" placeholder="What&#x27;s bothering you? (optional)" data-ph-gu="શું તકલીફ છે? (વૈકલ્પિક)"></textarea>
+        <button class="btn p" type="submit"><span class="t" data-gu="WhatsApp પર વિનંતી મોકલો">Request on WhatsApp</span></button>
+      </form>
+    </div>
+    <div class="mapbox rv"><iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=Roots%20Dentistry%2C%20Jasal%20Complex%2C%20Nanavati%20Circle%2C%20150%20Feet%20Ring%20Road%2C%20Rajkot&z=16&output=embed"></iframe></div>
+  </div>
+</div></section>
+<script>const plx=document.getElementById('plx');if(plx&&!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('scroll',()=>{const r=plx.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)plx.style.transform=`translateY(${(r.top/innerHeight)*-8}%)`},{passive:true});</script>
+
+<footer><div class="wrap">
+  <div><b>Roots Dentistry</b> · 208 Jasal Complex, Nanavati Circle, 150 Feet Ring Rd, Rajkot 360007</div>
+  <div><span class="t" data-gu="ડેમો વેબસાઇટ:">Demo website by</span> <a href="https://www.instagram.com/socialsphere.it" target="_blank" rel="noopener"><b>SocialSphere</b></a> · <span class="t" data-gu="વેબસાઇટ · સોશિયલ મીડિયા · શૂટ · PR">websites · social media · shoots · PR</span></div>
+  <div class="credit"><span class="t" data-gu="ફોટા: Roots Dentistry ના જાહેર Google Maps ફોટા, ફક્ત આ પ્રિવ્યૂ માટે. રેટિંગ અને રિવ્યૂ વિષયો Google Maps પરથી, Dec 2026.">Photos: public Google Maps photos of Roots Dentistry, used only for this private preview. Ratings and review topics from Google Maps, Dec 2026. A SocialSphere shoot would replace the photos.</span></div>
+</div></footer>
+<a class="fab" href="https://wa.me/918347760330?text=Hello%20Roots%20Dentistry%2C%20I%27d%20like%20to%20book%20an%20appointment." aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span><span class="t" data-gu="WhatsApp કરો">WhatsApp us</span></span></a>
+<script>
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('stuck',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{io.observe(el)});
+document.querySelectorAll('[data-stagger]').forEach(g=>[...g.children].forEach((c,i)=>c.style.transitionDelay=(i%8)*80+'ms'));
+const lg=document.getElementById('lang');let gu=false;
+lg.onclick=()=>{gu=!gu;document.documentElement.lang=gu?'gu':'en';document.body.classList.toggle('gu',gu);
+ document.querySelectorAll('.t').forEach(e=>{if(e.dataset.en===undefined)e.dataset.en=e.innerHTML;e.innerHTML=gu?e.dataset.gu:e.dataset.en});
+ document.querySelectorAll('[data-ph-gu]').forEach(e=>{if(!e.dataset.phEn)e.dataset.phEn=e.placeholder;e.placeholder=gu?e.dataset.phGu:e.dataset.phEn});
+ lg.textContent=gu?'English':'ગુજરાતી'};
+const fm=document.getElementById('ask');if(fm)fm.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(fm);
+ const lines=[fm.dataset.hi];for(const [k,v] of f.entries()){if(v)lines.push(k+': '+v)}
+ location.href='https://wa.me/'+fm.dataset.num+'?text='+encodeURIComponent(lines.join('\n'))});
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const box=document.getElementById('stage'),cv=document.getElementById('gl');
+const small=innerWidth<760,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:null===null,powerPreference:'high-performance'});
+R.setPixelRatio(Math.min(devicePixelRatio,small?1.5:2));
+R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.0;R.outputColorSpace=THREE.SRGBColorSpace;
+const S=new THREE.Scene();if(null!==null)S.background=new THREE.Color(null);
+const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
+const C=new THREE.PerspectiveCamera(32,1,.1,100);C.position.set(0,0,9);
+let W=1,H=1;function size(){W=box.clientWidth;H=box.clientHeight;R.setSize(W,H,false);C.aspect=W/H;C.updateProjectionMatrix();if(window.onSize)onSize(W,H)}
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+let vis=true;new IntersectionObserver(([e])=>vis=e.isIntersecting).observe(box);
+function glow(c1){const c=document.createElement('canvas');c.width=c.height=128;const g=c.getContext('2d');const r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,c1);r.addColorStop(.35,c1.replace(/[\d.]+\)$/,'0.35)'));r.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=r;g.fillRect(0,0,128,128);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t}
+function molar(seg){const g=new THREE.SphereGeometry(1,seg,Math.round(seg*.75));const p=g.attributes.position,v=new THREE.Vector3();
+ for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);let y=v.y;const a=Math.atan2(v.z,v.x),rr=v.x*v.x+v.z*v.z;
+  if(y>0){const k=Math.pow(y,2.2);y=y*.66+.16*k*(Math.pow(Math.abs(Math.cos(2*a+.4)),1.5)-.3)-.2*k*Math.exp(-rr*7)}
+  else{const s=1-.3*Math.min(1,-y);v.x*=s;v.z*=s;y*=.72}
+  p.setXYZ(i,v.x*1.08,y,v.z*.96)}
+ g.computeVertexNormals();return g}
+
+const grp=new THREE.Group();S.add(grp);
+const enamel=new THREE.MeshPhysicalMaterial({color:0xf7f2e8,roughness:.2,clearcoat:1,clearcoatRoughness:.08,sheen:.5,sheenColor:0xfff6e6,sheenRoughness:.4,transmission:.06,thickness:1});
+const crown=new THREE.Mesh(molar(small?96:144),enamel);grp.add(crown);
+[-1,1].forEach(s=>{const r=new THREE.Mesh(new THREE.CylinderGeometry(.36,.06,1.6,48,8),enamel);const p=r.geometry.attributes.position;for(let i=0;i<p.count;i++){const y=p.getY(i);p.setX(i,p.getX(i)+s*.08*(y-.8)*(y-.8)*.4)}r.geometry.computeVertexNormals();r.position.set(s*.43,-1.12,0);r.rotation.z=s*.1;grp.add(r)});
+const brass=new THREE.MeshStandardMaterial({color:0xb8925a,metalness:1,roughness:.22});
+const h1=new THREE.Mesh(new THREE.TorusGeometry(2.25,.022,24,240),brass),h2=new THREE.Mesh(new THREE.TorusGeometry(1.85,.012,16,240),brass);
+h1.rotation.x=1.25;h2.rotation.x=1.1;h2.rotation.y=.5;S.add(h1,h2);
+const dl=new THREE.DirectionalLight(0xfff3e0,1.6);dl.position.set(3,4,5);S.add(dl);
+const fl=new THREE.DirectionalLight(0xdde8ff,.6);fl.position.set(-4,-1,2);S.add(fl);
+window.onSize=(w,h)=>{const k=w<500?.82:1.12;grp.scale.setScalar(k);h1.scale.setScalar(k);h2.scale.setScalar(k);grp.position.x=0};
+function update(t){grp.rotation.y=t*.32+mx*.7;grp.rotation.x=.32+my*.25+Math.sin(t*.6)*.04;grp.position.y=.25+Math.sin(t*.9)*.08;
+ h1.rotation.z=t*.12;h2.rotation.z=-t*.18;h1.position.y=h2.position.y=grp.position.y-.1}
+
+size();addEventListener('resize',size);
+const clock=new THREE.Clock();
+function loop(){requestAnimationFrame(loop);if(!vis||document.hidden)return;update(clock.getElapsedTime());R.render(S,C)}
+if(still){update(1.5);R.render(S,C)}else loop();
+</script>
+</body>
+</html>
