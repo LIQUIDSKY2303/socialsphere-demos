@@ -83,7 +83,7 @@ body.gu h1,body.gu h2,body.gu h3{font-family:'Noto Sans Gujarati',system-ui,sans
 .score{display:inline-flex;gap:14px;align-items:center;margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 18px}
 .score b{font:400 34px 'DM Serif Display',serif;color:var(--acc)}
 .score span{font-size:13.5px;color:var(--muted);line-height:1.35}
-#stage{height:min(80vh,660px)}
+#stage{height:min(80vh,660px);border-radius:32px;overflow:hidden}
 .bldg{position:absolute;right:4%;bottom:6%;width:min(44%,240px);border-radius:18px;overflow:hidden;border:5px solid #fff;box-shadow:0 30px 60px -30px rgba(91,42,134,.5);transform:rotate(3deg);z-index:2}
 .bldg img{aspect-ratio:4/3;object-fit:cover;width:100%}
 @media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:92px}#stage{height:44vh;max-height:360px;order:-1}.bldg{width:150px;right:2%;bottom:-4%}}
@@ -217,8 +217,7 @@ function molar(seg){const g=new THREE.SphereGeometry(1,seg,Math.round(seg*.75));
 const bub=()=>new THREE.MeshPhysicalMaterial({color:0xffffff,transmission:1,thickness:.5,roughness:.02,ior:1.18,iridescence:1,iridescenceIOR:1.35,iridescenceThicknessRange:[180,720],clearcoat:1,specularIntensity:1});
 const seg=small?48:96;
 const twinA=new THREE.Mesh(new THREE.SphereGeometry(1,seg,seg*.75|0),bub()),twinB=new THREE.Mesh(new THREE.SphereGeometry(.86,seg,seg*.75|0),bub());S.add(twinA,twinB);
-const blobs=[[0xe0479b,-1.6,.9,-4,2.1],[0x8a4fc4,1.8,-.8,-4.5,2.4],[0xffb3d1,.2,-2,-3.5,1.4]].map(([c,x,y,z,r])=>{const m=new THREE.Mesh(new THREE.SphereGeometry(r,48,32),new THREE.MeshBasicMaterial({color:c}));m.position.set(x,y,z);S.add(m);return m});
-const fog=new THREE.Mesh(new THREE.PlaneGeometry(30,20),new THREE.MeshBasicMaterial({color:0xfbf2f6,transparent:true,opacity:.55}));fog.position.z=-2.6;S.add(fog);
+const blobs=[['rgba(226,71,155,0.85)',-1.4,.9,-4,7],['rgba(138,79,196,0.8)',1.7,-.7,-4.5,8],['rgba(255,170,205,0.9)',.2,-2,-3.5,5]].map(([c,x,y,z,r])=>{const m=new THREE.Sprite(new THREE.SpriteMaterial({map:glow(c),transparent:true,depthWrite:false,opacity:.75}));m.scale.set(r,r,1);m.position.set(x,y,z);S.add(m);return m});
 const smalls=[];for(let i=0;i<7;i++){const r=.12+Math.random()*.28;const m=new THREE.Mesh(new THREE.SphereGeometry(r,32,24),bub());m.userData={x:(Math.random()-.5)*5,y:(Math.random()-.5)*4,z:Math.random()*1.5-.5,s:.3+Math.random()*.5,p:Math.random()*6};S.add(m);smalls.push(m)}
 const dl=new THREE.DirectionalLight(0xffffff,1.4);dl.position.set(3,4,5);S.add(dl);
 window.onSize=(w,h)=>{C.position.z=w<500?11:9};

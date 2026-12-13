@@ -202,7 +202,7 @@ const box=document.getElementById('stage'),cv=document.getElementById('gl');
 const small=innerWidth<760,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:'#0c0907'===null,powerPreference:'high-performance'});
 R.setPixelRatio(Math.min(devicePixelRatio,small?1.5:2));
-R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.15;R.outputColorSpace=THREE.SRGBColorSpace;
+R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.35;R.outputColorSpace=THREE.SRGBColorSpace;
 const S=new THREE.Scene();if('#0c0907'!==null)S.background=new THREE.Color('#0c0907');
 const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
 const C=new THREE.PerspectiveCamera(32,1,.1,100);C.position.set(0,0,9);
@@ -218,10 +218,10 @@ function molar(seg){const g=new THREE.SphereGeometry(1,seg,Math.round(seg*.75));
  g.computeVertexNormals();return g}
 
 const grp=new THREE.Group();S.add(grp);
-const gold=new THREE.MeshPhysicalMaterial({color:0xf0b84f,metalness:1,roughness:.13,clearcoat:.5,clearcoatRoughness:.1});
+const gold=new THREE.MeshPhysicalMaterial({color:0xffcf73,metalness:1,roughness:.1,clearcoat:.5,clearcoatRoughness:.1});
 const band=new THREE.Mesh(new THREE.TorusGeometry(1.25,.14,small?48:96,small?160:280),gold);band.scale.z=1.25;grp.add(band);
 const prof=[[0,-.58],[.5,-.06],[.53,0],[.53,.03],[.38,.17],[.22,.22],[0,.22]].map(([x,y])=>new THREE.Vector2(x,y));
-const dia=new THREE.Mesh(new THREE.LatheGeometry(prof,16),new THREE.MeshPhysicalMaterial({color:0xffffff,transmission:1,thickness:1.4,ior:2.42,roughness:0,metalness:0,specularIntensity:1,envMapIntensity:3,flatShading:true,iridescence:.4}));
+const dia=new THREE.Mesh(new THREE.LatheGeometry(prof,16),new THREE.MeshPhysicalMaterial({color:0xf4f8ff,metalness:1,roughness:.02,envMapIntensity:2.6,flatShading:true,iridescence:.6,iridescenceIOR:1.6,clearcoat:1}));
 dia.position.y=1.25+.14+.62;grp.add(dia);
 const seat=new THREE.Mesh(new THREE.CylinderGeometry(.36,.2,.3,32,1,true),gold);seat.position.y=1.25+.24;grp.add(seat);
 for(let i=0;i<4;i++){const a=i/4*Math.PI*2+Math.PI/4;const pr=new THREE.Mesh(new THREE.CylinderGeometry(.035,.05,.62,12),gold);pr.position.set(Math.cos(a)*.42,1.25+.48,Math.sin(a)*.42);pr.rotation.set(Math.sin(a)*-.35,0,Math.cos(a)*.35);grp.add(pr)}
@@ -233,7 +233,7 @@ const k3=new THREE.PointLight(0xffffff,6,8);k3.position.set(0,3.2,2);S.add(k3);
 grp.rotation.x=.18;
 window.onSize=(w,h)=>{grp.scale.setScalar(w<500?.78:1);grp.position.y=-.45};
 function update(t){grp.rotation.y=t*.4+mx*.8;grp.rotation.x=.18+my*.25+Math.sin(t*.7)*.03;grp.position.y=-.45+Math.sin(t*.9)*.07;
- spk.forEach(s=>{const u=s.userData;const v=Math.max(0,Math.sin(t*2.2+u.p));const sc=.05+v*v*v*.5;s.scale.set(sc,sc,1);s.position.set(Math.cos(u.a+t*.1)*u.r*.6,u.y*.5+1.4+grp.position.y,Math.sin(u.a+t*.1)*u.r*.4+.6)})}
+ spk.forEach(s=>{const u=s.userData;const v=Math.max(0,Math.sin(t*2.2+u.p));const sc=.03+v*v*v*.28;s.scale.set(sc,sc,1);s.position.set(Math.cos(u.a+t*.1)*u.r*.6,u.y*.5+1.4+grp.position.y,Math.sin(u.a+t*.1)*u.r*.4+.6)})}
 
 size();addEventListener('resize',size);
 const clock=new THREE.Clock();
