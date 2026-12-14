@@ -212,7 +212,7 @@ const tgt=sample();const N=tgt.length;
 const pos=new Float32Array(N*3),home=new Float32Array(N*3),col=new Float32Array(N*3),vel=new Float32Array(N*3);
 const cA=new THREE.Color(0xff2d55),cB=new THREE.Color(0xffc65c);
 for(let i=0;i<N;i++){home[i*3]=tgt[i][0];home[i*3+1]=tgt[i][1]+.6;home[i*3+2]=(Math.random()-.5)*.4;
- pos[i*3]=(Math.random()-.5)*30;pos[i*3+1]=(Math.random()-.5)*20;pos[i*3+2]=(Math.random()-.5)*20;
+ pos[i*3]=home[i*3]+(Math.random()-.5)*6;pos[i*3+1]=home[i*3+1]+(Math.random()-.5)*4;pos[i*3+2]=(Math.random()-.5)*6;
  const c=cA.clone().lerp(cB,(tgt[i][0]+6)/12);col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b}
 const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));g.setAttribute('color',new THREE.BufferAttribute(col,3));
 const pts=new THREE.Points(g,new THREE.PointsMaterial({size:small?.12:.09,map:glow('rgba(255,255,255,1)'),vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));S.add(pts);
