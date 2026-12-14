@@ -207,7 +207,7 @@ function molar(seg){const g=new THREE.SphereGeometry(1,seg,Math.round(seg*.75));
 
 C.position.set(0,0,12);
 function sample(){const c=document.createElement('canvas'),W=600,H=180;c.width=W;c.height=H;const g=c.getContext('2d');g.fillStyle='#fff';g.font='900 150px Arial Black, Impact, sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('NEXUS',W/2,H/2+6);
- const d=g.getImageData(0,0,W,H).data,out=[];const st=small?4:3;for(let y=0;y<H;y+=st)for(let x=0;x<W;x+=st)if(d[(y*W+x)*4+3]>128)out.push([(x-W/2)/48,-(y-H/2)/48]);return out}
+ const d=g.getImageData(0,0,W,H).data,out=[];const st=small?3:2;for(let y=0;y<H;y+=st)for(let x=0;x<W;x+=st)if(d[(y*W+x)*4+3]>128)out.push([(x-W/2)/62,-(y-H/2)/62]);return out}
 const tgt=sample();const N=tgt.length;
 const pos=new Float32Array(N*3),home=new Float32Array(N*3),col=new Float32Array(N*3),vel=new Float32Array(N*3);
 const cA=new THREE.Color(0xff2d55),cB=new THREE.Color(0xffc65c);
@@ -215,8 +215,8 @@ for(let i=0;i<N;i++){home[i*3]=tgt[i][0];home[i*3+1]=tgt[i][1]+.6;home[i*3+2]=(M
  pos[i*3]=home[i*3]+(Math.random()-.5)*6;pos[i*3+1]=home[i*3+1]+(Math.random()-.5)*4;pos[i*3+2]=(Math.random()-.5)*6;
  const c=cA.clone().lerp(cB,(tgt[i][0]+6)/12);col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b}
 const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));g.setAttribute('color',new THREE.BufferAttribute(col,3));
-const pts=new THREE.Points(g,new THREE.PointsMaterial({size:small?.12:.09,map:glow('rgba(255,255,255,1)'),vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));S.add(pts);
-const back=new THREE.Sprite(new THREE.SpriteMaterial({map:glow('rgba(255,45,85,0.7)'),blending:THREE.AdditiveBlending,transparent:true,depthWrite:false,opacity:.35}));back.scale.set(16,7,1);back.position.set(0,.6,-3);S.add(back);
+const pts=new THREE.Points(g,new THREE.PointsMaterial({size:small?.16:.13,map:glow('rgba(255,255,255,1)'),vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));S.add(pts);
+const back=new THREE.Sprite(new THREE.SpriteMaterial({map:glow('rgba(255,45,85,0.7)'),blending:THREE.AdditiveBlending,transparent:true,depthWrite:false,opacity:.5}));back.scale.set(14,6,1);back.position.set(0,.6,-3);S.add(back);
 const ray=new THREE.Raycaster(),mp=new THREE.Vector2(9,9),hit=new THREE.Vector3(),plane=new THREE.Plane(new THREE.Vector3(0,0,1),0);let act=0;
 function setP(x,y){mp.set(x/innerWidth*2-1,-(y/innerHeight)*2+1);act=1}
 addEventListener('pointermove',e=>setP(e.clientX,e.clientY),{passive:true});addEventListener('touchmove',e=>{const t0=e.touches[0];setP(t0.clientX,t0.clientY)},{passive:true});
