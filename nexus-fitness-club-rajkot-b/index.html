@@ -58,7 +58,10 @@ h2{font:var(--h2font);letter-spacing:-.02em;margin:10px 0 18px;line-height:1.08}
 .mapbox{border-radius:22px;overflow:hidden;min-height:340px;border:1px solid var(--line)}
 .mapbox iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:var(--mapf,none)}
 form.ask{display:grid;gap:10px;margin-top:22px}
-form.ask .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form.ask .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+form.ask input,form.ask select,form.ask textarea{min-width:0;max-width:100%;display:block}
+form.ask input[type=date]{-webkit-appearance:none;appearance:none;min-height:48px;line-height:1.2}
+@media(max-width:560px){form.ask .row{grid-template-columns:1fr}}
 form.ask input,form.ask select,form.ask textarea{width:100%;font:15px var(--bf);padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 form.ask textarea{min-height:76px;resize:vertical}
 footer{padding:44px 0 110px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
